@@ -52,7 +52,7 @@ app.post('/signin', async (req, res) => {
     // const ok=await bcrypt.compare(req.body.password,database.users[0].password);
     // if(req.body.email===database.users[1].email && req.body.password===database.users[1].password){
     //     res.json('success');
-    // }else{
+    // }else{ 
     //     res.status(400).json('error logging in');
     // }
 
